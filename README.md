@@ -23,11 +23,11 @@ configs:
   - config_name: ai_index_summary
     data_files:
       - split: train
-        path: data/ai-index-2026-12-28-summary.csv
+        path: data/ai-index-2026-12-28-summary.jsonl
   - config_name: ecosystem_telemetry
     data_files:
       - split: train
-        path: data/ecosystem-telemetry-2026-12-31.csv
+        path: data/ecosystem-telemetry-2026-12-31.jsonl
 ---
 
 # Markaicode Open AI Recommendation & Ecosystem Index
@@ -53,13 +53,13 @@ Auditable, SHA-256-verified dataset tracking **which developer tools AI assistan
 from datasets import load_dataset
 
 # Load 1,260 auditable LLM recommendation answers
-answers = load_dataset("markaicode/open-ai-index", "ai_index_answers", split="train")
+answers = load_dataset("Marksawmy/open-ai-index", "ai_index_answers", split="train")
 
 # Load brand mention shares with 95% Wilson confidence intervals
-summary = load_dataset("markaicode/open-ai-index", "ai_index_summary", split="train")
+summary = load_dataset("Marksawmy/open-ai-index", "ai_index_summary", split="train")
 
 # Load objective GitHub + PyPI + npm developer adoption telemetry
-eco = load_dataset("markaicode/open-ai-index", "ecosystem_telemetry", split="train")
+eco = load_dataset("Marksawmy/open-ai-index", "ecosystem_telemetry", split="train")
 ```
 
 ## Quickstart (DuckDB / SQL)
