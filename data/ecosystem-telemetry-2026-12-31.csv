@@ -1,0 +1,53 @@
+as_of,slug,name,category,github_repo,github_stars,github_forks,github_open_issues,github_pushed_at,license,pypi_package,pypi_downloads_30d,npm_package,npm_downloads_30d,combined_pkg_downloads_30d,external_adoption_percentile
+2026-12-31,typescript,TypeScript,language,microsoft/TypeScript,112287,13945,5474,2026-12-30T21:34:37Z,Apache-2.0,,,typescript,2080745870,2080745870,100
+2026-12-31,fastapi,FastAPI,web-framework,fastapi/fastapi,105955,10387,38,2026-12-30T18:53:20Z,MIT,fastapi,590390515,,,590390515,98
+2026-12-31,nextjs,Next.js,web-framework,vercel/next.js,144195,32179,4419,2026-12-31T00:01:50Z,MIT,,,next,411917510,411917510,96
+2026-12-31,supabase,Supabase,baas,supabase/supabase,116653,14851,1759,2026-12-31T00:12:21Z,Apache-2.0,supabase,33989768,@supabase/supabase-js,290364804,324354572,94
+2026-12-31,redis,Redis,database,redis/redis,78204,25008,3259,2026-12-30T11:47:26Z,NOASSERTION,redis,279945993,redis,102411717,382357710,92
+2026-12-31,langchain,LangChain,agent-framework,langchain-ai/langchain,151372,25421,900,2026-12-30T08:09:49Z,MIT,langchain,178812839,langchain,18165632,196978471,90
+2026-12-31,hugging-face,Hugging Face Transformers,ml-framework,huggingface/transformers,170535,35669,1251,2026-12-31T00:15:20Z,Apache-2.0,transformers,120314171,@huggingface/transformers,20808018,141122189,88
+2026-12-31,openai-api,OpenAI API,llm-api,openai/openai-python,32478,5247,98,2026-12-30T23:40:18Z,Apache-2.0,openai,424220838,openai,286918246,711139084,87
+2026-12-31,postgresql,PostgreSQL,database,postgres/postgres,23407,6124,0,2026-12-30T21:29:48Z,NOASSERTION,psycopg,261517743,pg,501013437,762531180,85
+2026-12-31,flask,Flask,web-framework,pallets/flask,73864,17392,5,2026-10-30T15:05:22Z,BSD-3-Clause,flask,153440069,,,153440069,83
+2026-12-31,claude-code,Claude Code,ai-coding,anthropics/claude-code,161022,24924,12878,2026-12-30T07:35:49Z,,,,@anthropic-ai/claude-code,58021146,58021146,81
+2026-12-31,litellm,LiteLLM,llm-gateway,BerriAI/litellm,66434,14582,6523,2026-12-31T00:15:20Z,NOASSERTION,litellm,132390140,,,132390140,79
+2026-12-31,mcp,Model Context Protocol (MCP),agent-protocol,modelcontextprotocol/specification,10050,1976,73,2026-12-29T20:43:51Z,NOASSERTION,mcp,429298095,@modelcontextprotocol/sdk,435518206,864816301,77
+2026-12-31,duckdb,DuckDB,analytics-db,duckdb/duckdb,44675,4457,1386,2026-12-30T14:58:51Z,MIT,duckdb,135815642,duckdb,1317397,137133039,75
+2026-12-31,pytorch,PyTorch,ml-framework,pytorch/pytorch,106587,30431,20035,2026-12-31T00:07:30Z,NOASSERTION,torch,57330170,,,57330170,73
+2026-12-31,langgraph,LangGraph,agent-framework,langchain-ai/langgraph,47038,8222,572,2026-12-31T00:12:57Z,MIT,langgraph,63804945,@langchain/langgraph,23703471,87508416,71
+2026-12-31,elasticsearch,Elasticsearch,search-database,elastic/elasticsearch,79690,26107,6992,2026-12-30T22:57:26Z,NOASSERTION,elasticsearch,31869426,@elastic/elasticsearch,13414329,45283755,69
+2026-12-31,ollama,Ollama,local-llm,ollama/ollama,191973,20032,5290,2026-12-31T00:12:11Z,MIT,ollama,13310447,ollama,4721219,18031666,67
+2026-12-31,anthropic-api,Anthropic API,llm-api,anthropics/anthropic-sdk-python,4245,988,313,2026-12-22T18:33:10Z,Apache-2.0,anthropic,224637002,@anthropic-ai/sdk,358147649,582784651,65
+2026-12-31,celery,Celery,task-queue,celery/celery,29453,5363,830,2026-12-26T05:36:27Z,NOASSERTION,celery,55479765,,,55479765,63
+2026-12-31,gemini-api,Gemini API,llm-api,googleapis/python-genai,4176,1107,457,2026-12-30T20:11:20Z,Apache-2.0,google-genai,173625169,@google/genai,163066926,336692095,62
+2026-12-31,pgvector,pgvector,vector-database,pgvector/pgvector,24159,1455,16,2026-12-30T18:22:59Z,NOASSERTION,pgvector,44829020,pgvector,4744214,49573234,60
+2026-12-31,qdrant,Qdrant,vector-database,qdrant/qdrant,36242,2996,1011,2026-12-30T18:19:17Z,Apache-2.0,qdrant-client,18149452,@qdrant/js-client-rest,4008337,22157789,58
+2026-12-31,ray,Ray,distributed-compute,ray-project/ray,44661,8499,4131,2026-12-31T00:01:25Z,Apache-2.0,ray,15721174,,,15721174,56
+2026-12-31,ansible,Ansible,automation,ansible/ansible,72238,24343,965,2026-12-23T16:45:55Z,GPL-3.0,ansible,9087984,,,9087984,54
+2026-12-31,mlflow,MLflow,mlops,mlflow/mlflow,30912,6874,1310,2026-12-30T23:54:31Z,Apache-2.0,mlflow,20926168,,,20926168,52
+2026-12-31,sentence-transformers,Sentence Transformers,ml-framework,UKPLab/sentence-transformers,19447,3213,1425,2026-12-30T14:18:43Z,Apache-2.0,sentence-transformers,22294823,,,22294823,50
+2026-12-31,vllm,vLLM,inference-engine,vllm-project/vllm,99914,27067,14907,2026-12-30T21:00:05Z,Apache-2.0,vllm,3009406,,,3009406,48
+2026-12-31,apache-airflow,Apache Airflow,orchestration,apache/airflow,48128,18831,2593,2026-12-31T00:15:45Z,Apache-2.0,apache-airflow,5044547,,,5044547,46
+2026-12-31,chroma,Chroma,vector-database,chroma-core/chroma,29982,2718,1120,2026-12-25T21:08:18Z,Apache-2.0,chromadb,6776180,chromadb,1222921,7999101,44
+2026-12-31,open-webui,Open WebUI,local-llm,open-webui/open-webui,162537,23537,320,2026-12-30T23:05:43Z,NOASSERTION,open-webui,1393276,,,1393276,42
+2026-12-31,milvus,Milvus,vector-database,milvus-io/milvus,46971,4394,1831,2026-12-30T19:21:32Z,Apache-2.0,pymilvus,3294811,@zilliz/milvus2-sdk-node,1342812,4637623,40
+2026-12-31,kubeflow,Kubeflow,mlops,kubeflow/kubeflow,16032,2720,1,2026-09-30T23:20:11Z,Apache-2.0,kfp,12003643,,,12003643,38
+2026-12-31,crewai,CrewAI,agent-framework,crewAIInc/crewAI,62419,9718,2012,2026-12-30T23:22:06Z,MIT,crewai,2553822,,,2553822,37
+2026-12-31,langsmith,LangSmith,llm-observability,langchain-ai/langsmith-sdk,1088,317,202,2026-10-16T17:24:02Z,MIT,langsmith,100271982,langsmith,45084205,145356187,35
+2026-12-31,weaviate,Weaviate,vector-database,weaviate/weaviate,17023,1464,952,2026-12-30T19:47:44Z,NOASSERTION,weaviate-client,5505491,weaviate-client,2022189,7527680,33
+2026-12-31,llamaindex,LlamaIndex,agent-framework,run-llama/llama_index,53416,8968,1968,2026-12-30T00:48:31Z,MIT,llama-index,1516442,llamaindex,748796,2265238,31
+2026-12-31,nvidia-triton,NVIDIA Triton,inference-engine,triton-inference-server/server,11228,1890,884,2026-12-24T16:04:13Z,BSD-3-Clause,tritonclient,7560693,,,7560693,29
+2026-12-31,llamacpp,llama.cpp,local-llm,ggml-org/llama.cpp,141343,28169,3580,2026-12-30T23:39:58Z,MIT,llama-cpp-python,589944,,,589944,27
+2026-12-31,sglang,SGLang,inference-engine,sgl-project/sglang,40338,12184,9987,2026-12-31T00:14:59Z,Apache-2.0,sglang,851488,,,851488,25
+2026-12-31,autogen,AutoGen,agent-framework,microsoft/autogen,62031,9484,1168,2026-11-12T10:19:36Z,CC-BY-4.0,autogen-agentchat,408874,,,408874,23
+2026-12-31,modal,Modal,gpu-cloud,modal-labs/modal-client,547,164,33,2026-12-30T16:25:18Z,Apache-2.0,modal,42538206,,,42538206,21
+2026-12-31,hardhat,Hardhat,web3,NomicFoundation/hardhat,8531,1775,558,2026-12-30T18:53:35Z,NOASSERTION,,,hardhat,2215012,2215012,19
+2026-12-31,haystack,Haystack,agent-framework,deepset-ai/haystack,27352,3682,245,2026-12-30T18:49:18Z,Apache-2.0,haystack-ai,629984,,,629984,17
+2026-12-31,groq,Groq,llm-api,groq/groq-python,623,66,5,2026-09-04T20:45:45Z,Apache-2.0,groq,15733885,groq-sdk,5600146,21334031,15
+2026-12-31,pinecone,Pinecone,vector-database,pinecone-io/pinecone-python-client,457,148,63,2026-12-29T21:03:10Z,Apache-2.0,pinecone,5433608,@pinecone-database/pinecone,4656564,10090172,13
+2026-12-31,kubernetes,Kubernetes,infrastructure,kubernetes/kubernetes,128055,44654,3413,2026-12-30T21:28:30Z,Apache-2.0,,,,,,12
+2026-12-31,deepseek,DeepSeek,llm-api,deepseek-ai/DeepSeek-V3,105096,16740,394,2025-08-28T03:24:37Z,MIT,,,,,,10
+2026-12-31,grafana,Grafana,observability,grafana/grafana,78650,15144,3135,2026-12-30T23:51:48Z,AGPL-3.0,,,,,,8
+2026-12-31,terraform,Terraform,iac,hashicorp/terraform,50694,10608,1971,2026-12-30T00:05:24Z,NOASSERTION,,,,,,6
+2026-12-31,jan-ai,Jan AI,local-llm,janhq/jan,46969,3402,667,2026-12-28T08:36:23Z,NOASSERTION,,,,,,4
+2026-12-31,argocd,ArgoCD,gitops,argoproj/argo-cd,24940,8187,4611,2026-12-30T20:03:26Z,Apache-2.0,,,,,,2

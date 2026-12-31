@@ -1,0 +1,2709 @@
+{
+  "version": "ecosystem-telemetry-v1",
+  "generated_at": "2026-12-31T00:16:35.734Z",
+  "as_of": "2026-12-31",
+  "sources": [
+    "https://api.github.com/repos/{owner}/{repo}",
+    "https://pypistats.org/api/packages/{package}/recent",
+    "https://api.npmjs.org/downloads/point/last-month/{package}"
+  ],
+  "counts": {
+    "tools": 52,
+    "github_ok": 52,
+    "pypi_ok": 42,
+    "npm_ok": 26
+  },
+  "by_slug": {
+    "typescript": {
+      "slug": "typescript",
+      "name": "TypeScript",
+      "category": "language",
+      "github": {
+        "repo": "microsoft/TypeScript",
+        "ok": true,
+        "stars": 112287,
+        "forks": 13945,
+        "open_issues": 5474,
+        "pushed_at": "2026-12-30T21:34:37Z",
+        "license": "Apache-2.0",
+        "archived": false
+      },
+      "pypi": null,
+      "npm": {
+        "package": "typescript",
+        "ok": true,
+        "downloads_30d": 2080745870
+      },
+      "combined_pkg_downloads_30d": 2080745870,
+      "external_adoption_percentile": 100
+    },
+    "fastapi": {
+      "slug": "fastapi",
+      "name": "FastAPI",
+      "category": "web-framework",
+      "github": {
+        "repo": "fastapi/fastapi",
+        "ok": true,
+        "stars": 105955,
+        "forks": 10387,
+        "open_issues": 38,
+        "pushed_at": "2026-12-30T18:53:20Z",
+        "license": "MIT",
+        "archived": false
+      },
+      "pypi": {
+        "package": "fastapi",
+        "ok": true,
+        "downloads_30d": 590390515,
+        "downloads_7d": 130949797,
+        "downloads_1d": 21238720
+      },
+      "npm": null,
+      "combined_pkg_downloads_30d": 590390515,
+      "external_adoption_percentile": 98
+    },
+    "nextjs": {
+      "slug": "nextjs",
+      "name": "Next.js",
+      "category": "web-framework",
+      "github": {
+        "repo": "vercel/next.js",
+        "ok": true,
+        "stars": 144195,
+        "forks": 32179,
+        "open_issues": 4419,
+        "pushed_at": "2026-12-31T00:01:50Z",
+        "license": "MIT",
+        "archived": false
+      },
+      "pypi": null,
+      "npm": {
+        "package": "next",
+        "ok": true,
+        "downloads_30d": 411917510
+      },
+      "combined_pkg_downloads_30d": 411917510,
+      "external_adoption_percentile": 96
+    },
+    "supabase": {
+      "slug": "supabase",
+      "name": "Supabase",
+      "category": "baas",
+      "github": {
+        "repo": "supabase/supabase",
+        "ok": true,
+        "stars": 116653,
+        "forks": 14851,
+        "open_issues": 1759,
+        "pushed_at": "2026-12-31T00:12:21Z",
+        "license": "Apache-2.0",
+        "archived": false
+      },
+      "pypi": {
+        "package": "supabase",
+        "ok": true,
+        "downloads_30d": 33989768,
+        "downloads_7d": 7610736,
+        "downloads_1d": 1282911
+      },
+      "npm": {
+        "package": "@supabase/supabase-js",
+        "ok": true,
+        "downloads_30d": 290364804
+      },
+      "combined_pkg_downloads_30d": 324354572,
+      "external_adoption_percentile": 94
+    },
+    "redis": {
+      "slug": "redis",
+      "name": "Redis",
+      "category": "database",
+      "github": {
+        "repo": "redis/redis",
+        "ok": true,
+        "stars": 78204,
+        "forks": 25008,
+        "open_issues": 3259,
+        "pushed_at": "2026-12-30T11:47:26Z",
+        "license": "NOASSERTION",
+        "archived": false
+      },
+      "pypi": {
+        "package": "redis",
+        "ok": true,
+        "downloads_30d": 279945993,
+        "downloads_7d": 57787620,
+        "downloads_1d": 9414534
+      },
+      "npm": {
+        "package": "redis",
+        "ok": true,
+        "downloads_30d": 102411717
+      },
+      "combined_pkg_downloads_30d": 382357710,
+      "external_adoption_percentile": 92
+    },
+    "langchain": {
+      "slug": "langchain",
+      "name": "LangChain",
+      "category": "agent-framework",
+      "github": {
+        "repo": "langchain-ai/langchain",
+        "ok": true,
+        "stars": 151372,
+        "forks": 25421,
+        "open_issues": 900,
+        "pushed_at": "2026-12-30T08:09:49Z",
+        "license": "MIT",
+        "archived": false
+      },
+      "pypi": {
+        "package": "langchain",
+        "ok": true,
+        "downloads_30d": 178812839,
+        "downloads_7d": 41524767,
+        "downloads_1d": 6159304
+      },
+      "npm": {
+        "package": "langchain",
+        "ok": true,
+        "downloads_30d": 18165632
+      },
+      "combined_pkg_downloads_30d": 196978471,
+      "external_adoption_percentile": 90
+    },
+    "hugging-face": {
+      "slug": "hugging-face",
+      "name": "Hugging Face Transformers",
+      "category": "ml-framework",
+      "github": {
+        "repo": "huggingface/transformers",
+        "ok": true,
+        "stars": 170535,
+        "forks": 35669,
+        "open_issues": 1251,
+        "pushed_at": "2026-12-31T00:15:20Z",
+        "license": "Apache-2.0",
+        "archived": false
+      },
+      "pypi": {
+        "package": "transformers",
+        "ok": true,
+        "downloads_30d": 120314171,
+        "downloads_7d": 27690477,
+        "downloads_1d": 4286602
+      },
+      "npm": {
+        "package": "@huggingface/transformers",
+        "ok": true,
+        "downloads_30d": 20808018
+      },
+      "combined_pkg_downloads_30d": 141122189,
+      "external_adoption_percentile": 88
+    },
+    "openai-api": {
+      "slug": "openai-api",
+      "name": "OpenAI API",
+      "category": "llm-api",
+      "github": {
+        "repo": "openai/openai-python",
+        "ok": true,
+        "stars": 32478,
+        "forks": 5247,
+        "open_issues": 98,
+        "pushed_at": "2026-12-30T23:40:18Z",
+        "license": "Apache-2.0",
+        "archived": false
+      },
+      "pypi": {
+        "package": "openai",
+        "ok": true,
+        "downloads_30d": 424220838,
+        "downloads_7d": 96474489,
+        "downloads_1d": 16387124
+      },
+      "npm": {
+        "package": "openai",
+        "ok": true,
+        "downloads_30d": 286918246
+      },
+      "combined_pkg_downloads_30d": 711139084,
+      "external_adoption_percentile": 87
+    },
+    "postgresql": {
+      "slug": "postgresql",
+      "name": "PostgreSQL",
+      "category": "database",
+      "github": {
+        "repo": "postgres/postgres",
+        "ok": true,
+        "stars": 23407,
+        "forks": 6124,
+        "open_issues": 0,
+        "pushed_at": "2026-12-30T21:29:48Z",
+        "license": "NOASSERTION",
+        "archived": false
+      },
+      "pypi": {
+        "package": "psycopg",
+        "ok": true,
+        "downloads_30d": 261517743,
+        "downloads_7d": 59279587,
+        "downloads_1d": 9681891
+      },
+      "npm": {
+        "package": "pg",
+        "ok": true,
+        "downloads_30d": 501013437
+      },
+      "combined_pkg_downloads_30d": 762531180,
+      "external_adoption_percentile": 85
+    },
+    "flask": {
+      "slug": "flask",
+      "name": "Flask",
+      "category": "web-framework",
+      "github": {
+        "repo": "pallets/flask",
+        "ok": true,
+        "stars": 73864,
+        "forks": 17392,
+        "open_issues": 5,
+        "pushed_at": "2026-10-30T15:05:22Z",
+        "license": "BSD-3-Clause",
+        "archived": false
+      },
+      "pypi": {
+        "package": "flask",
+        "ok": true,
+        "downloads_30d": 153440069,
+        "downloads_7d": 30939715,
+        "downloads_1d": 4965063
+      },
+      "npm": null,
+      "combined_pkg_downloads_30d": 153440069,
+      "external_adoption_percentile": 83
+    },
+    "claude-code": {
+      "slug": "claude-code",
+      "name": "Claude Code",
+      "category": "ai-coding",
+      "github": {
+        "repo": "anthropics/claude-code",
+        "ok": true,
+        "stars": 161022,
+        "forks": 24924,
+        "open_issues": 12878,
+        "pushed_at": "2026-12-30T07:35:49Z",
+        "license": null,
+        "archived": false
+      },
+      "pypi": null,
+      "npm": {
+        "package": "@anthropic-ai/claude-code",
+        "ok": true,
+        "downloads_30d": 58021146
+      },
+      "combined_pkg_downloads_30d": 58021146,
+      "external_adoption_percentile": 81
+    },
+    "litellm": {
+      "slug": "litellm",
+      "name": "LiteLLM",
+      "category": "llm-gateway",
+      "github": {
+        "repo": "BerriAI/litellm",
+        "ok": true,
+        "stars": 66434,
+        "forks": 14582,
+        "open_issues": 6523,
+        "pushed_at": "2026-12-31T00:15:20Z",
+        "license": "NOASSERTION",
+        "archived": false
+      },
+      "pypi": {
+        "package": "litellm",
+        "ok": true,
+        "downloads_30d": 132390140,
+        "downloads_7d": 29992827,
+        "downloads_1d": 4621118
+      },
+      "npm": null,
+      "combined_pkg_downloads_30d": 132390140,
+      "external_adoption_percentile": 79
+    },
+    "mcp": {
+      "slug": "mcp",
+      "name": "Model Context Protocol (MCP)",
+      "category": "agent-protocol",
+      "github": {
+        "repo": "modelcontextprotocol/specification",
+        "ok": true,
+        "stars": 10050,
+        "forks": 1976,
+        "open_issues": 73,
+        "pushed_at": "2026-12-29T20:43:51Z",
+        "license": "NOASSERTION",
+        "archived": false
+      },
+      "pypi": {
+        "package": "mcp",
+        "ok": true,
+        "downloads_30d": 429298095,
+        "downloads_7d": 107231563,
+        "downloads_1d": 17244919
+      },
+      "npm": {
+        "package": "@modelcontextprotocol/sdk",
+        "ok": true,
+        "downloads_30d": 435518206
+      },
+      "combined_pkg_downloads_30d": 864816301,
+      "external_adoption_percentile": 77
+    },
+    "duckdb": {
+      "slug": "duckdb",
+      "name": "DuckDB",
+      "category": "analytics-db",
+      "github": {
+        "repo": "duckdb/duckdb",
+        "ok": true,
+        "stars": 44675,
+        "forks": 4457,
+        "open_issues": 1386,
+        "pushed_at": "2026-12-30T14:58:51Z",
+        "license": "MIT",
+        "archived": false
+      },
+      "pypi": {
+        "package": "duckdb",
+        "ok": true,
+        "downloads_30d": 135815642,
+        "downloads_7d": 29689330,
+        "downloads_1d": 4477626
+      },
+      "npm": {
+        "package": "duckdb",
+        "ok": true,
+        "downloads_30d": 1317397
+      },
+      "combined_pkg_downloads_30d": 137133039,
+      "external_adoption_percentile": 75
+    },
+    "pytorch": {
+      "slug": "pytorch",
+      "name": "PyTorch",
+      "category": "ml-framework",
+      "github": {
+        "repo": "pytorch/pytorch",
+        "ok": true,
+        "stars": 106587,
+        "forks": 30431,
+        "open_issues": 20035,
+        "pushed_at": "2026-12-31T00:07:30Z",
+        "license": "NOASSERTION",
+        "archived": false
+      },
+      "pypi": {
+        "package": "torch",
+        "ok": true,
+        "downloads_30d": 57330170,
+        "downloads_7d": 13594663,
+        "downloads_1d": 2151399
+      },
+      "npm": null,
+      "combined_pkg_downloads_30d": 57330170,
+      "external_adoption_percentile": 73
+    },
+    "langgraph": {
+      "slug": "langgraph",
+      "name": "LangGraph",
+      "category": "agent-framework",
+      "github": {
+        "repo": "langchain-ai/langgraph",
+        "ok": true,
+        "stars": 47038,
+        "forks": 8222,
+        "open_issues": 572,
+        "pushed_at": "2026-12-31T00:12:57Z",
+        "license": "MIT",
+        "archived": false
+      },
+      "pypi": {
+        "package": "langgraph",
+        "ok": true,
+        "downloads_30d": 63804945,
+        "downloads_7d": 13174943,
+        "downloads_1d": 2237075
+      },
+      "npm": {
+        "package": "@langchain/langgraph",
+        "ok": true,
+        "downloads_30d": 23703471
+      },
+      "combined_pkg_downloads_30d": 87508416,
+      "external_adoption_percentile": 71
+    },
+    "elasticsearch": {
+      "slug": "elasticsearch",
+      "name": "Elasticsearch",
+      "category": "search-database",
+      "github": {
+        "repo": "elastic/elasticsearch",
+        "ok": true,
+        "stars": 79690,
+        "forks": 26107,
+        "open_issues": 6992,
+        "pushed_at": "2026-12-30T22:57:26Z",
+        "license": "NOASSERTION",
+        "archived": false
+      },
+      "pypi": {
+        "package": "elasticsearch",
+        "ok": true,
+        "downloads_30d": 31869426,
+        "downloads_7d": 6257194,
+        "downloads_1d": 1005198
+      },
+      "npm": {
+        "package": "@elastic/elasticsearch",
+        "ok": true,
+        "downloads_30d": 13414329
+      },
+      "combined_pkg_downloads_30d": 45283755,
+      "external_adoption_percentile": 69
+    },
+    "ollama": {
+      "slug": "ollama",
+      "name": "Ollama",
+      "category": "local-llm",
+      "github": {
+        "repo": "ollama/ollama",
+        "ok": true,
+        "stars": 191973,
+        "forks": 20032,
+        "open_issues": 5290,
+        "pushed_at": "2026-12-31T00:12:11Z",
+        "license": "MIT",
+        "archived": false
+      },
+      "pypi": {
+        "package": "ollama",
+        "ok": true,
+        "downloads_30d": 13310447,
+        "downloads_7d": 2844082,
+        "downloads_1d": 449567
+      },
+      "npm": {
+        "package": "ollama",
+        "ok": true,
+        "downloads_30d": 4721219
+      },
+      "combined_pkg_downloads_30d": 18031666,
+      "external_adoption_percentile": 67
+    },
+    "anthropic-api": {
+      "slug": "anthropic-api",
+      "name": "Anthropic API",
+      "category": "llm-api",
+      "github": {
+        "repo": "anthropics/anthropic-sdk-python",
+        "ok": true,
+        "stars": 4245,
+        "forks": 988,
+        "open_issues": 313,
+        "pushed_at": "2026-12-22T18:33:10Z",
+        "license": "Apache-2.0",
+        "archived": false
+      },
+      "pypi": {
+        "package": "anthropic",
+        "ok": true,
+        "downloads_30d": 224637002,
+        "downloads_7d": 48484148,
+        "downloads_1d": 7903133
+      },
+      "npm": {
+        "package": "@anthropic-ai/sdk",
+        "ok": true,
+        "downloads_30d": 358147649
+      },
+      "combined_pkg_downloads_30d": 582784651,
+      "external_adoption_percentile": 65
+    },
+    "celery": {
+      "slug": "celery",
+      "name": "Celery",
+      "category": "task-queue",
+      "github": {
+        "repo": "celery/celery",
+        "ok": true,
+        "stars": 29453,
+        "forks": 5363,
+        "open_issues": 830,
+        "pushed_at": "2026-12-26T05:36:27Z",
+        "license": "NOASSERTION",
+        "archived": false
+      },
+      "pypi": {
+        "package": "celery",
+        "ok": true,
+        "downloads_30d": 55479765,
+        "downloads_7d": 10235030,
+        "downloads_1d": 1774832
+      },
+      "npm": null,
+      "combined_pkg_downloads_30d": 55479765,
+      "external_adoption_percentile": 63
+    },
+    "gemini-api": {
+      "slug": "gemini-api",
+      "name": "Gemini API",
+      "category": "llm-api",
+      "github": {
+        "repo": "googleapis/python-genai",
+        "ok": true,
+        "stars": 4176,
+        "forks": 1107,
+        "open_issues": 457,
+        "pushed_at": "2026-12-30T20:11:20Z",
+        "license": "Apache-2.0",
+        "archived": false
+      },
+      "pypi": {
+        "package": "google-genai",
+        "ok": true,
+        "downloads_30d": 173625169,
+        "downloads_7d": 36131719,
+        "downloads_1d": 5810271
+      },
+      "npm": {
+        "package": "@google/genai",
+        "ok": true,
+        "downloads_30d": 163066926
+      },
+      "combined_pkg_downloads_30d": 336692095,
+      "external_adoption_percentile": 62
+    },
+    "pgvector": {
+      "slug": "pgvector",
+      "name": "pgvector",
+      "category": "vector-database",
+      "github": {
+        "repo": "pgvector/pgvector",
+        "ok": true,
+        "stars": 24159,
+        "forks": 1455,
+        "open_issues": 16,
+        "pushed_at": "2026-12-30T18:22:59Z",
+        "license": "NOASSERTION",
+        "archived": false
+      },
+      "pypi": {
+        "package": "pgvector",
+        "ok": true,
+        "downloads_30d": 44829020,
+        "downloads_7d": 9006991,
+        "downloads_1d": 1556797
+      },
+      "npm": {
+        "package": "pgvector",
+        "ok": true,
+        "downloads_30d": 4744214
+      },
+      "combined_pkg_downloads_30d": 49573234,
+      "external_adoption_percentile": 60
+    },
+    "qdrant": {
+      "slug": "qdrant",
+      "name": "Qdrant",
+      "category": "vector-database",
+      "github": {
+        "repo": "qdrant/qdrant",
+        "ok": true,
+        "stars": 36242,
+        "forks": 2996,
+        "open_issues": 1011,
+        "pushed_at": "2026-12-30T18:19:17Z",
+        "license": "Apache-2.0",
+        "archived": false
+      },
+      "pypi": {
+        "package": "qdrant-client",
+        "ok": true,
+        "downloads_30d": 18149452,
+        "downloads_7d": 4244976,
+        "downloads_1d": 633157
+      },
+      "npm": {
+        "package": "@qdrant/js-client-rest",
+        "ok": true,
+        "downloads_30d": 4008337
+      },
+      "combined_pkg_downloads_30d": 22157789,
+      "external_adoption_percentile": 58
+    },
+    "ray": {
+      "slug": "ray",
+      "name": "Ray",
+      "category": "distributed-compute",
+      "github": {
+        "repo": "ray-project/ray",
+        "ok": true,
+        "stars": 44661,
+        "forks": 8499,
+        "open_issues": 4131,
+        "pushed_at": "2026-12-31T00:01:25Z",
+        "license": "Apache-2.0",
+        "archived": false
+      },
+      "pypi": {
+        "package": "ray",
+        "ok": true,
+        "downloads_30d": 15721174,
+        "downloads_7d": 3115453,
+        "downloads_1d": 451972
+      },
+      "npm": null,
+      "combined_pkg_downloads_30d": 15721174,
+      "external_adoption_percentile": 56
+    },
+    "ansible": {
+      "slug": "ansible",
+      "name": "Ansible",
+      "category": "automation",
+      "github": {
+        "repo": "ansible/ansible",
+        "ok": true,
+        "stars": 72238,
+        "forks": 24343,
+        "open_issues": 965,
+        "pushed_at": "2026-12-23T16:45:55Z",
+        "license": "GPL-3.0",
+        "archived": false
+      },
+      "pypi": {
+        "package": "ansible",
+        "ok": true,
+        "downloads_30d": 9087984,
+        "downloads_7d": 1836662,
+        "downloads_1d": 324973
+      },
+      "npm": null,
+      "combined_pkg_downloads_30d": 9087984,
+      "external_adoption_percentile": 54
+    },
+    "mlflow": {
+      "slug": "mlflow",
+      "name": "MLflow",
+      "category": "mlops",
+      "github": {
+        "repo": "mlflow/mlflow",
+        "ok": true,
+        "stars": 30912,
+        "forks": 6874,
+        "open_issues": 1310,
+        "pushed_at": "2026-12-30T23:54:31Z",
+        "license": "Apache-2.0",
+        "archived": false
+      },
+      "pypi": {
+        "package": "mlflow",
+        "ok": true,
+        "downloads_30d": 20926168,
+        "downloads_7d": 3822441,
+        "downloads_1d": 608316
+      },
+      "npm": null,
+      "combined_pkg_downloads_30d": 20926168,
+      "external_adoption_percentile": 52
+    },
+    "sentence-transformers": {
+      "slug": "sentence-transformers",
+      "name": "Sentence Transformers",
+      "category": "ml-framework",
+      "github": {
+        "repo": "UKPLab/sentence-transformers",
+        "ok": true,
+        "stars": 19447,
+        "forks": 3213,
+        "open_issues": 1425,
+        "pushed_at": "2026-12-30T14:18:43Z",
+        "license": "Apache-2.0",
+        "archived": false
+      },
+      "pypi": {
+        "package": "sentence-transformers",
+        "ok": true,
+        "downloads_30d": 22294823,
+        "downloads_7d": 4799817,
+        "downloads_1d": 725844
+      },
+      "npm": null,
+      "combined_pkg_downloads_30d": 22294823,
+      "external_adoption_percentile": 50
+    },
+    "vllm": {
+      "slug": "vllm",
+      "name": "vLLM",
+      "category": "inference-engine",
+      "github": {
+        "repo": "vllm-project/vllm",
+        "ok": true,
+        "stars": 99914,
+        "forks": 27067,
+        "open_issues": 14907,
+        "pushed_at": "2026-12-30T21:00:05Z",
+        "license": "Apache-2.0",
+        "archived": false
+      },
+      "pypi": {
+        "package": "vllm",
+        "ok": true,
+        "downloads_30d": 3009406,
+        "downloads_7d": 750562,
+        "downloads_1d": 117094
+      },
+      "npm": null,
+      "combined_pkg_downloads_30d": 3009406,
+      "external_adoption_percentile": 48
+    },
+    "apache-airflow": {
+      "slug": "apache-airflow",
+      "name": "Apache Airflow",
+      "category": "orchestration",
+      "github": {
+        "repo": "apache/airflow",
+        "ok": true,
+        "stars": 48128,
+        "forks": 18831,
+        "open_issues": 2593,
+        "pushed_at": "2026-12-31T00:15:45Z",
+        "license": "Apache-2.0",
+        "archived": false
+      },
+      "pypi": {
+        "package": "apache-airflow",
+        "ok": true,
+        "downloads_30d": 5044547,
+        "downloads_7d": 953825,
+        "downloads_1d": 155511
+      },
+      "npm": null,
+      "combined_pkg_downloads_30d": 5044547,
+      "external_adoption_percentile": 46
+    },
+    "chroma": {
+      "slug": "chroma",
+      "name": "Chroma",
+      "category": "vector-database",
+      "github": {
+        "repo": "chroma-core/chroma",
+        "ok": true,
+        "stars": 29982,
+        "forks": 2718,
+        "open_issues": 1120,
+        "pushed_at": "2026-12-25T21:08:18Z",
+        "license": "Apache-2.0",
+        "archived": false
+      },
+      "pypi": {
+        "package": "chromadb",
+        "ok": true,
+        "downloads_30d": 6776180,
+        "downloads_7d": 1395266,
+        "downloads_1d": 218850
+      },
+      "npm": {
+        "package": "chromadb",
+        "ok": true,
+        "downloads_30d": 1222921
+      },
+      "combined_pkg_downloads_30d": 7999101,
+      "external_adoption_percentile": 44
+    },
+    "open-webui": {
+      "slug": "open-webui",
+      "name": "Open WebUI",
+      "category": "local-llm",
+      "github": {
+        "repo": "open-webui/open-webui",
+        "ok": true,
+        "stars": 162537,
+        "forks": 23537,
+        "open_issues": 320,
+        "pushed_at": "2026-12-30T23:05:43Z",
+        "license": "NOASSERTION",
+        "archived": false
+      },
+      "pypi": {
+        "package": "open-webui",
+        "ok": true,
+        "downloads_30d": 1393276,
+        "downloads_7d": 276376,
+        "downloads_1d": 29396
+      },
+      "npm": null,
+      "combined_pkg_downloads_30d": 1393276,
+      "external_adoption_percentile": 42
+    },
+    "milvus": {
+      "slug": "milvus",
+      "name": "Milvus",
+      "category": "vector-database",
+      "github": {
+        "repo": "milvus-io/milvus",
+        "ok": true,
+        "stars": 46971,
+        "forks": 4394,
+        "open_issues": 1831,
+        "pushed_at": "2026-12-30T19:21:32Z",
+        "license": "Apache-2.0",
+        "archived": false
+      },
+      "pypi": {
+        "package": "pymilvus",
+        "ok": true,
+        "downloads_30d": 3294811,
+        "downloads_7d": 674276,
+        "downloads_1d": 123301
+      },
+      "npm": {
+        "package": "@zilliz/milvus2-sdk-node",
+        "ok": true,
+        "downloads_30d": 1342812
+      },
+      "combined_pkg_downloads_30d": 4637623,
+      "external_adoption_percentile": 40
+    },
+    "kubeflow": {
+      "slug": "kubeflow",
+      "name": "Kubeflow",
+      "category": "mlops",
+      "github": {
+        "repo": "kubeflow/kubeflow",
+        "ok": true,
+        "stars": 16032,
+        "forks": 2720,
+        "open_issues": 1,
+        "pushed_at": "2026-09-30T23:20:11Z",
+        "license": "Apache-2.0",
+        "archived": false
+      },
+      "pypi": {
+        "package": "kfp",
+        "ok": true,
+        "downloads_30d": 12003643,
+        "downloads_7d": 2267327,
+        "downloads_1d": 314247
+      },
+      "npm": null,
+      "combined_pkg_downloads_30d": 12003643,
+      "external_adoption_percentile": 38
+    },
+    "crewai": {
+      "slug": "crewai",
+      "name": "CrewAI",
+      "category": "agent-framework",
+      "github": {
+        "repo": "crewAIInc/crewAI",
+        "ok": true,
+        "stars": 62419,
+        "forks": 9718,
+        "open_issues": 2012,
+        "pushed_at": "2026-12-30T23:22:06Z",
+        "license": "MIT",
+        "archived": false
+      },
+      "pypi": {
+        "package": "crewai",
+        "ok": true,
+        "downloads_30d": 2553822,
+        "downloads_7d": 606263,
+        "downloads_1d": 84819
+      },
+      "npm": null,
+      "combined_pkg_downloads_30d": 2553822,
+      "external_adoption_percentile": 37
+    },
+    "langsmith": {
+      "slug": "langsmith",
+      "name": "LangSmith",
+      "category": "llm-observability",
+      "github": {
+        "repo": "langchain-ai/langsmith-sdk",
+        "ok": true,
+        "stars": 1088,
+        "forks": 317,
+        "open_issues": 202,
+        "pushed_at": "2026-10-16T17:24:02Z",
+        "license": "MIT",
+        "archived": true
+      },
+      "pypi": {
+        "package": "langsmith",
+        "ok": true,
+        "downloads_30d": 100271982,
+        "downloads_7d": 19761037,
+        "downloads_1d": 3336063
+      },
+      "npm": {
+        "package": "langsmith",
+        "ok": true,
+        "downloads_30d": 45084205
+      },
+      "combined_pkg_downloads_30d": 145356187,
+      "external_adoption_percentile": 35
+    },
+    "weaviate": {
+      "slug": "weaviate",
+      "name": "Weaviate",
+      "category": "vector-database",
+      "github": {
+        "repo": "weaviate/weaviate",
+        "ok": true,
+        "stars": 17023,
+        "forks": 1464,
+        "open_issues": 952,
+        "pushed_at": "2026-12-30T19:47:44Z",
+        "license": "NOASSERTION",
+        "archived": false
+      },
+      "pypi": {
+        "package": "weaviate-client",
+        "ok": true,
+        "downloads_30d": 5505491,
+        "downloads_7d": 1163552,
+        "downloads_1d": 187697
+      },
+      "npm": {
+        "package": "weaviate-client",
+        "ok": true,
+        "downloads_30d": 2022189
+      },
+      "combined_pkg_downloads_30d": 7527680,
+      "external_adoption_percentile": 33
+    },
+    "llamaindex": {
+      "slug": "llamaindex",
+      "name": "LlamaIndex",
+      "category": "agent-framework",
+      "github": {
+        "repo": "run-llama/llama_index",
+        "ok": true,
+        "stars": 53416,
+        "forks": 8968,
+        "open_issues": 1968,
+        "pushed_at": "2026-12-30T00:48:31Z",
+        "license": "MIT",
+        "archived": false
+      },
+      "pypi": {
+        "package": "llama-index",
+        "ok": true,
+        "downloads_30d": 1516442,
+        "downloads_7d": 264351,
+        "downloads_1d": 47244
+      },
+      "npm": {
+        "package": "llamaindex",
+        "ok": true,
+        "downloads_30d": 748796
+      },
+      "combined_pkg_downloads_30d": 2265238,
+      "external_adoption_percentile": 31
+    },
+    "nvidia-triton": {
+      "slug": "nvidia-triton",
+      "name": "NVIDIA Triton",
+      "category": "inference-engine",
+      "github": {
+        "repo": "triton-inference-server/server",
+        "ok": true,
+        "stars": 11228,
+        "forks": 1890,
+        "open_issues": 884,
+        "pushed_at": "2026-12-24T16:04:13Z",
+        "license": "BSD-3-Clause",
+        "archived": false
+      },
+      "pypi": {
+        "package": "tritonclient",
+        "ok": true,
+        "downloads_30d": 7560693,
+        "downloads_7d": 1690489,
+        "downloads_1d": 253132
+      },
+      "npm": null,
+      "combined_pkg_downloads_30d": 7560693,
+      "external_adoption_percentile": 29
+    },
+    "llamacpp": {
+      "slug": "llamacpp",
+      "name": "llama.cpp",
+      "category": "local-llm",
+      "github": {
+        "repo": "ggml-org/llama.cpp",
+        "ok": true,
+        "stars": 141343,
+        "forks": 28169,
+        "open_issues": 3580,
+        "pushed_at": "2026-12-30T23:39:58Z",
+        "license": "MIT",
+        "archived": false
+      },
+      "pypi": {
+        "package": "llama-cpp-python",
+        "ok": true,
+        "downloads_30d": 589944,
+        "downloads_7d": 122734,
+        "downloads_1d": 17512
+      },
+      "npm": null,
+      "combined_pkg_downloads_30d": 589944,
+      "external_adoption_percentile": 27
+    },
+    "sglang": {
+      "slug": "sglang",
+      "name": "SGLang",
+      "category": "inference-engine",
+      "github": {
+        "repo": "sgl-project/sglang",
+        "ok": true,
+        "stars": 40338,
+        "forks": 12184,
+        "open_issues": 9987,
+        "pushed_at": "2026-12-31T00:14:59Z",
+        "license": "Apache-2.0",
+        "archived": false
+      },
+      "pypi": {
+        "package": "sglang",
+        "ok": true,
+        "downloads_30d": 851488,
+        "downloads_7d": 109046,
+        "downloads_1d": 24087
+      },
+      "npm": null,
+      "combined_pkg_downloads_30d": 851488,
+      "external_adoption_percentile": 25
+    },
+    "autogen": {
+      "slug": "autogen",
+      "name": "AutoGen",
+      "category": "agent-framework",
+      "github": {
+        "repo": "microsoft/autogen",
+        "ok": true,
+        "stars": 62031,
+        "forks": 9484,
+        "open_issues": 1168,
+        "pushed_at": "2026-11-12T10:19:36Z",
+        "license": "CC-BY-4.0",
+        "archived": true
+      },
+      "pypi": {
+        "package": "autogen-agentchat",
+        "ok": true,
+        "downloads_30d": 408874,
+        "downloads_7d": 65762,
+        "downloads_1d": 9121
+      },
+      "npm": null,
+      "combined_pkg_downloads_30d": 408874,
+      "external_adoption_percentile": 23
+    },
+    "modal": {
+      "slug": "modal",
+      "name": "Modal",
+      "category": "gpu-cloud",
+      "github": {
+        "repo": "modal-labs/modal-client",
+        "ok": true,
+        "stars": 547,
+        "forks": 164,
+        "open_issues": 33,
+        "pushed_at": "2026-12-30T16:25:18Z",
+        "license": "Apache-2.0",
+        "archived": false
+      },
+      "pypi": {
+        "package": "modal",
+        "ok": true,
+        "downloads_30d": 42538206,
+        "downloads_7d": 8395496,
+        "downloads_1d": 1477121
+      },
+      "npm": null,
+      "combined_pkg_downloads_30d": 42538206,
+      "external_adoption_percentile": 21
+    },
+    "hardhat": {
+      "slug": "hardhat",
+      "name": "Hardhat",
+      "category": "web3",
+      "github": {
+        "repo": "NomicFoundation/hardhat",
+        "ok": true,
+        "stars": 8531,
+        "forks": 1775,
+        "open_issues": 558,
+        "pushed_at": "2026-12-30T18:53:35Z",
+        "license": "NOASSERTION",
+        "archived": false
+      },
+      "pypi": null,
+      "npm": {
+        "package": "hardhat",
+        "ok": true,
+        "downloads_30d": 2215012
+      },
+      "combined_pkg_downloads_30d": 2215012,
+      "external_adoption_percentile": 19
+    },
+    "haystack": {
+      "slug": "haystack",
+      "name": "Haystack",
+      "category": "agent-framework",
+      "github": {
+        "repo": "deepset-ai/haystack",
+        "ok": true,
+        "stars": 27352,
+        "forks": 3682,
+        "open_issues": 245,
+        "pushed_at": "2026-12-30T18:49:18Z",
+        "license": "Apache-2.0",
+        "archived": false
+      },
+      "pypi": {
+        "package": "haystack-ai",
+        "ok": true,
+        "downloads_30d": 629984,
+        "downloads_7d": 123335,
+        "downloads_1d": 19149
+      },
+      "npm": null,
+      "combined_pkg_downloads_30d": 629984,
+      "external_adoption_percentile": 17
+    },
+    "groq": {
+      "slug": "groq",
+      "name": "Groq",
+      "category": "llm-api",
+      "github": {
+        "repo": "groq/groq-python",
+        "ok": true,
+        "stars": 623,
+        "forks": 66,
+        "open_issues": 5,
+        "pushed_at": "2026-09-04T20:45:45Z",
+        "license": "Apache-2.0",
+        "archived": false
+      },
+      "pypi": {
+        "package": "groq",
+        "ok": true,
+        "downloads_30d": 15733885,
+        "downloads_7d": 3290290,
+        "downloads_1d": 513372
+      },
+      "npm": {
+        "package": "groq-sdk",
+        "ok": true,
+        "downloads_30d": 5600146
+      },
+      "combined_pkg_downloads_30d": 21334031,
+      "external_adoption_percentile": 15
+    },
+    "pinecone": {
+      "slug": "pinecone",
+      "name": "Pinecone",
+      "category": "vector-database",
+      "github": {
+        "repo": "pinecone-io/pinecone-python-client",
+        "ok": true,
+        "stars": 457,
+        "forks": 148,
+        "open_issues": 63,
+        "pushed_at": "2026-12-29T21:03:10Z",
+        "license": "Apache-2.0",
+        "archived": false
+      },
+      "pypi": {
+        "package": "pinecone",
+        "ok": true,
+        "downloads_30d": 5433608,
+        "downloads_7d": 1138448,
+        "downloads_1d": 199736
+      },
+      "npm": {
+        "package": "@pinecone-database/pinecone",
+        "ok": true,
+        "downloads_30d": 4656564
+      },
+      "combined_pkg_downloads_30d": 10090172,
+      "external_adoption_percentile": 13
+    },
+    "kubernetes": {
+      "slug": "kubernetes",
+      "name": "Kubernetes",
+      "category": "infrastructure",
+      "github": {
+        "repo": "kubernetes/kubernetes",
+        "ok": true,
+        "stars": 128055,
+        "forks": 44654,
+        "open_issues": 3413,
+        "pushed_at": "2026-12-30T21:28:30Z",
+        "license": "Apache-2.0",
+        "archived": false
+      },
+      "pypi": null,
+      "npm": null,
+      "combined_pkg_downloads_30d": null,
+      "external_adoption_percentile": 12
+    },
+    "deepseek": {
+      "slug": "deepseek",
+      "name": "DeepSeek",
+      "category": "llm-api",
+      "github": {
+        "repo": "deepseek-ai/DeepSeek-V3",
+        "ok": true,
+        "stars": 105096,
+        "forks": 16740,
+        "open_issues": 394,
+        "pushed_at": "2025-08-28T03:24:37Z",
+        "license": "MIT",
+        "archived": false
+      },
+      "pypi": null,
+      "npm": null,
+      "combined_pkg_downloads_30d": null,
+      "external_adoption_percentile": 10
+    },
+    "grafana": {
+      "slug": "grafana",
+      "name": "Grafana",
+      "category": "observability",
+      "github": {
+        "repo": "grafana/grafana",
+        "ok": true,
+        "stars": 78650,
+        "forks": 15144,
+        "open_issues": 3135,
+        "pushed_at": "2026-12-30T23:51:48Z",
+        "license": "AGPL-3.0",
+        "archived": false
+      },
+      "pypi": null,
+      "npm": null,
+      "combined_pkg_downloads_30d": null,
+      "external_adoption_percentile": 8
+    },
+    "terraform": {
+      "slug": "terraform",
+      "name": "Terraform",
+      "category": "iac",
+      "github": {
+        "repo": "hashicorp/terraform",
+        "ok": true,
+        "stars": 50694,
+        "forks": 10608,
+        "open_issues": 1971,
+        "pushed_at": "2026-12-30T00:05:24Z",
+        "license": "NOASSERTION",
+        "archived": false
+      },
+      "pypi": null,
+      "npm": null,
+      "combined_pkg_downloads_30d": null,
+      "external_adoption_percentile": 6
+    },
+    "jan-ai": {
+      "slug": "jan-ai",
+      "name": "Jan AI",
+      "category": "local-llm",
+      "github": {
+        "repo": "janhq/jan",
+        "ok": true,
+        "stars": 46969,
+        "forks": 3402,
+        "open_issues": 667,
+        "pushed_at": "2026-12-28T08:36:23Z",
+        "license": "NOASSERTION",
+        "archived": false
+      },
+      "pypi": null,
+      "npm": null,
+      "combined_pkg_downloads_30d": null,
+      "external_adoption_percentile": 4
+    },
+    "argocd": {
+      "slug": "argocd",
+      "name": "ArgoCD",
+      "category": "gitops",
+      "github": {
+        "repo": "argoproj/argo-cd",
+        "ok": true,
+        "stars": 24940,
+        "forks": 8187,
+        "open_issues": 4611,
+        "pushed_at": "2026-12-30T20:03:26Z",
+        "license": "Apache-2.0",
+        "archived": false
+      },
+      "pypi": null,
+      "npm": null,
+      "combined_pkg_downloads_30d": null,
+      "external_adoption_percentile": 2
+    }
+  },
+  "records": [
+    {
+      "slug": "typescript",
+      "name": "TypeScript",
+      "category": "language",
+      "github": {
+        "repo": "microsoft/TypeScript",
+        "ok": true,
+        "stars": 112287,
+        "forks": 13945,
+        "open_issues": 5474,
+        "pushed_at": "2026-12-30T21:34:37Z",
+        "license": "Apache-2.0",
+        "archived": false
+      },
+      "pypi": null,
+      "npm": {
+        "package": "typescript",
+        "ok": true,
+        "downloads_30d": 2080745870
+      },
+      "combined_pkg_downloads_30d": 2080745870,
+      "external_adoption_percentile": 100
+    },
+    {
+      "slug": "fastapi",
+      "name": "FastAPI",
+      "category": "web-framework",
+      "github": {
+        "repo": "fastapi/fastapi",
+        "ok": true,
+        "stars": 105955,
+        "forks": 10387,
+        "open_issues": 38,
+        "pushed_at": "2026-12-30T18:53:20Z",
+        "license": "MIT",
+        "archived": false
+      },
+      "pypi": {
+        "package": "fastapi",
+        "ok": true,
+        "downloads_30d": 590390515,
+        "downloads_7d": 130949797,
+        "downloads_1d": 21238720
+      },
+      "npm": null,
+      "combined_pkg_downloads_30d": 590390515,
+      "external_adoption_percentile": 98
+    },
+    {
+      "slug": "nextjs",
+      "name": "Next.js",
+      "category": "web-framework",
+      "github": {
+        "repo": "vercel/next.js",
+        "ok": true,
+        "stars": 144195,
+        "forks": 32179,
+        "open_issues": 4419,
+        "pushed_at": "2026-12-31T00:01:50Z",
+        "license": "MIT",
+        "archived": false
+      },
+      "pypi": null,
+      "npm": {
+        "package": "next",
+        "ok": true,
+        "downloads_30d": 411917510
+      },
+      "combined_pkg_downloads_30d": 411917510,
+      "external_adoption_percentile": 96
+    },
+    {
+      "slug": "supabase",
+      "name": "Supabase",
+      "category": "baas",
+      "github": {
+        "repo": "supabase/supabase",
+        "ok": true,
+        "stars": 116653,
+        "forks": 14851,
+        "open_issues": 1759,
+        "pushed_at": "2026-12-31T00:12:21Z",
+        "license": "Apache-2.0",
+        "archived": false
+      },
+      "pypi": {
+        "package": "supabase",
+        "ok": true,
+        "downloads_30d": 33989768,
+        "downloads_7d": 7610736,
+        "downloads_1d": 1282911
+      },
+      "npm": {
+        "package": "@supabase/supabase-js",
+        "ok": true,
+        "downloads_30d": 290364804
+      },
+      "combined_pkg_downloads_30d": 324354572,
+      "external_adoption_percentile": 94
+    },
+    {
+      "slug": "redis",
+      "name": "Redis",
+      "category": "database",
+      "github": {
+        "repo": "redis/redis",
+        "ok": true,
+        "stars": 78204,
+        "forks": 25008,
+        "open_issues": 3259,
+        "pushed_at": "2026-12-30T11:47:26Z",
+        "license": "NOASSERTION",
+        "archived": false
+      },
+      "pypi": {
+        "package": "redis",
+        "ok": true,
+        "downloads_30d": 279945993,
+        "downloads_7d": 57787620,
+        "downloads_1d": 9414534
+      },
+      "npm": {
+        "package": "redis",
+        "ok": true,
+        "downloads_30d": 102411717
+      },
+      "combined_pkg_downloads_30d": 382357710,
+      "external_adoption_percentile": 92
+    },
+    {
+      "slug": "langchain",
+      "name": "LangChain",
+      "category": "agent-framework",
+      "github": {
+        "repo": "langchain-ai/langchain",
+        "ok": true,
+        "stars": 151372,
+        "forks": 25421,
+        "open_issues": 900,
+        "pushed_at": "2026-12-30T08:09:49Z",
+        "license": "MIT",
+        "archived": false
+      },
+      "pypi": {
+        "package": "langchain",
+        "ok": true,
+        "downloads_30d": 178812839,
+        "downloads_7d": 41524767,
+        "downloads_1d": 6159304
+      },
+      "npm": {
+        "package": "langchain",
+        "ok": true,
+        "downloads_30d": 18165632
+      },
+      "combined_pkg_downloads_30d": 196978471,
+      "external_adoption_percentile": 90
+    },
+    {
+      "slug": "hugging-face",
+      "name": "Hugging Face Transformers",
+      "category": "ml-framework",
+      "github": {
+        "repo": "huggingface/transformers",
+        "ok": true,
+        "stars": 170535,
+        "forks": 35669,
+        "open_issues": 1251,
+        "pushed_at": "2026-12-31T00:15:20Z",
+        "license": "Apache-2.0",
+        "archived": false
+      },
+      "pypi": {
+        "package": "transformers",
+        "ok": true,
+        "downloads_30d": 120314171,
+        "downloads_7d": 27690477,
+        "downloads_1d": 4286602
+      },
+      "npm": {
+        "package": "@huggingface/transformers",
+        "ok": true,
+        "downloads_30d": 20808018
+      },
+      "combined_pkg_downloads_30d": 141122189,
+      "external_adoption_percentile": 88
+    },
+    {
+      "slug": "openai-api",
+      "name": "OpenAI API",
+      "category": "llm-api",
+      "github": {
+        "repo": "openai/openai-python",
+        "ok": true,
+        "stars": 32478,
+        "forks": 5247,
+        "open_issues": 98,
+        "pushed_at": "2026-12-30T23:40:18Z",
+        "license": "Apache-2.0",
+        "archived": false
+      },
+      "pypi": {
+        "package": "openai",
+        "ok": true,
+        "downloads_30d": 424220838,
+        "downloads_7d": 96474489,
+        "downloads_1d": 16387124
+      },
+      "npm": {
+        "package": "openai",
+        "ok": true,
+        "downloads_30d": 286918246
+      },
+      "combined_pkg_downloads_30d": 711139084,
+      "external_adoption_percentile": 87
+    },
+    {
+      "slug": "postgresql",
+      "name": "PostgreSQL",
+      "category": "database",
+      "github": {
+        "repo": "postgres/postgres",
+        "ok": true,
+        "stars": 23407,
+        "forks": 6124,
+        "open_issues": 0,
+        "pushed_at": "2026-12-30T21:29:48Z",
+        "license": "NOASSERTION",
+        "archived": false
+      },
+      "pypi": {
+        "package": "psycopg",
+        "ok": true,
+        "downloads_30d": 261517743,
+        "downloads_7d": 59279587,
+        "downloads_1d": 9681891
+      },
+      "npm": {
+        "package": "pg",
+        "ok": true,
+        "downloads_30d": 501013437
+      },
+      "combined_pkg_downloads_30d": 762531180,
+      "external_adoption_percentile": 85
+    },
+    {
+      "slug": "flask",
+      "name": "Flask",
+      "category": "web-framework",
+      "github": {
+        "repo": "pallets/flask",
+        "ok": true,
+        "stars": 73864,
+        "forks": 17392,
+        "open_issues": 5,
+        "pushed_at": "2026-10-30T15:05:22Z",
+        "license": "BSD-3-Clause",
+        "archived": false
+      },
+      "pypi": {
+        "package": "flask",
+        "ok": true,
+        "downloads_30d": 153440069,
+        "downloads_7d": 30939715,
+        "downloads_1d": 4965063
+      },
+      "npm": null,
+      "combined_pkg_downloads_30d": 153440069,
+      "external_adoption_percentile": 83
+    },
+    {
+      "slug": "claude-code",
+      "name": "Claude Code",
+      "category": "ai-coding",
+      "github": {
+        "repo": "anthropics/claude-code",
+        "ok": true,
+        "stars": 161022,
+        "forks": 24924,
+        "open_issues": 12878,
+        "pushed_at": "2026-12-30T07:35:49Z",
+        "license": null,
+        "archived": false
+      },
+      "pypi": null,
+      "npm": {
+        "package": "@anthropic-ai/claude-code",
+        "ok": true,
+        "downloads_30d": 58021146
+      },
+      "combined_pkg_downloads_30d": 58021146,
+      "external_adoption_percentile": 81
+    },
+    {
+      "slug": "litellm",
+      "name": "LiteLLM",
+      "category": "llm-gateway",
+      "github": {
+        "repo": "BerriAI/litellm",
+        "ok": true,
+        "stars": 66434,
+        "forks": 14582,
+        "open_issues": 6523,
+        "pushed_at": "2026-12-31T00:15:20Z",
+        "license": "NOASSERTION",
+        "archived": false
+      },
+      "pypi": {
+        "package": "litellm",
+        "ok": true,
+        "downloads_30d": 132390140,
+        "downloads_7d": 29992827,
+        "downloads_1d": 4621118
+      },
+      "npm": null,
+      "combined_pkg_downloads_30d": 132390140,
+      "external_adoption_percentile": 79
+    },
+    {
+      "slug": "mcp",
+      "name": "Model Context Protocol (MCP)",
+      "category": "agent-protocol",
+      "github": {
+        "repo": "modelcontextprotocol/specification",
+        "ok": true,
+        "stars": 10050,
+        "forks": 1976,
+        "open_issues": 73,
+        "pushed_at": "2026-12-29T20:43:51Z",
+        "license": "NOASSERTION",
+        "archived": false
+      },
+      "pypi": {
+        "package": "mcp",
+        "ok": true,
+        "downloads_30d": 429298095,
+        "downloads_7d": 107231563,
+        "downloads_1d": 17244919
+      },
+      "npm": {
+        "package": "@modelcontextprotocol/sdk",
+        "ok": true,
+        "downloads_30d": 435518206
+      },
+      "combined_pkg_downloads_30d": 864816301,
+      "external_adoption_percentile": 77
+    },
+    {
+      "slug": "duckdb",
+      "name": "DuckDB",
+      "category": "analytics-db",
+      "github": {
+        "repo": "duckdb/duckdb",
+        "ok": true,
+        "stars": 44675,
+        "forks": 4457,
+        "open_issues": 1386,
+        "pushed_at": "2026-12-30T14:58:51Z",
+        "license": "MIT",
+        "archived": false
+      },
+      "pypi": {
+        "package": "duckdb",
+        "ok": true,
+        "downloads_30d": 135815642,
+        "downloads_7d": 29689330,
+        "downloads_1d": 4477626
+      },
+      "npm": {
+        "package": "duckdb",
+        "ok": true,
+        "downloads_30d": 1317397
+      },
+      "combined_pkg_downloads_30d": 137133039,
+      "external_adoption_percentile": 75
+    },
+    {
+      "slug": "pytorch",
+      "name": "PyTorch",
+      "category": "ml-framework",
+      "github": {
+        "repo": "pytorch/pytorch",
+        "ok": true,
+        "stars": 106587,
+        "forks": 30431,
+        "open_issues": 20035,
+        "pushed_at": "2026-12-31T00:07:30Z",
+        "license": "NOASSERTION",
+        "archived": false
+      },
+      "pypi": {
+        "package": "torch",
+        "ok": true,
+        "downloads_30d": 57330170,
+        "downloads_7d": 13594663,
+        "downloads_1d": 2151399
+      },
+      "npm": null,
+      "combined_pkg_downloads_30d": 57330170,
+      "external_adoption_percentile": 73
+    },
+    {
+      "slug": "langgraph",
+      "name": "LangGraph",
+      "category": "agent-framework",
+      "github": {
+        "repo": "langchain-ai/langgraph",
+        "ok": true,
+        "stars": 47038,
+        "forks": 8222,
+        "open_issues": 572,
+        "pushed_at": "2026-12-31T00:12:57Z",
+        "license": "MIT",
+        "archived": false
+      },
+      "pypi": {
+        "package": "langgraph",
+        "ok": true,
+        "downloads_30d": 63804945,
+        "downloads_7d": 13174943,
+        "downloads_1d": 2237075
+      },
+      "npm": {
+        "package": "@langchain/langgraph",
+        "ok": true,
+        "downloads_30d": 23703471
+      },
+      "combined_pkg_downloads_30d": 87508416,
+      "external_adoption_percentile": 71
+    },
+    {
+      "slug": "elasticsearch",
+      "name": "Elasticsearch",
+      "category": "search-database",
+      "github": {
+        "repo": "elastic/elasticsearch",
+        "ok": true,
+        "stars": 79690,
+        "forks": 26107,
+        "open_issues": 6992,
+        "pushed_at": "2026-12-30T22:57:26Z",
+        "license": "NOASSERTION",
+        "archived": false
+      },
+      "pypi": {
+        "package": "elasticsearch",
+        "ok": true,
+        "downloads_30d": 31869426,
+        "downloads_7d": 6257194,
+        "downloads_1d": 1005198
+      },
+      "npm": {
+        "package": "@elastic/elasticsearch",
+        "ok": true,
+        "downloads_30d": 13414329
+      },
+      "combined_pkg_downloads_30d": 45283755,
+      "external_adoption_percentile": 69
+    },
+    {
+      "slug": "ollama",
+      "name": "Ollama",
+      "category": "local-llm",
+      "github": {
+        "repo": "ollama/ollama",
+        "ok": true,
+        "stars": 191973,
+        "forks": 20032,
+        "open_issues": 5290,
+        "pushed_at": "2026-12-31T00:12:11Z",
+        "license": "MIT",
+        "archived": false
+      },
+      "pypi": {
+        "package": "ollama",
+        "ok": true,
+        "downloads_30d": 13310447,
+        "downloads_7d": 2844082,
+        "downloads_1d": 449567
+      },
+      "npm": {
+        "package": "ollama",
+        "ok": true,
+        "downloads_30d": 4721219
+      },
+      "combined_pkg_downloads_30d": 18031666,
+      "external_adoption_percentile": 67
+    },
+    {
+      "slug": "anthropic-api",
+      "name": "Anthropic API",
+      "category": "llm-api",
+      "github": {
+        "repo": "anthropics/anthropic-sdk-python",
+        "ok": true,
+        "stars": 4245,
+        "forks": 988,
+        "open_issues": 313,
+        "pushed_at": "2026-12-22T18:33:10Z",
+        "license": "Apache-2.0",
+        "archived": false
+      },
+      "pypi": {
+        "package": "anthropic",
+        "ok": true,
+        "downloads_30d": 224637002,
+        "downloads_7d": 48484148,
+        "downloads_1d": 7903133
+      },
+      "npm": {
+        "package": "@anthropic-ai/sdk",
+        "ok": true,
+        "downloads_30d": 358147649
+      },
+      "combined_pkg_downloads_30d": 582784651,
+      "external_adoption_percentile": 65
+    },
+    {
+      "slug": "celery",
+      "name": "Celery",
+      "category": "task-queue",
+      "github": {
+        "repo": "celery/celery",
+        "ok": true,
+        "stars": 29453,
+        "forks": 5363,
+        "open_issues": 830,
+        "pushed_at": "2026-12-26T05:36:27Z",
+        "license": "NOASSERTION",
+        "archived": false
+      },
+      "pypi": {
+        "package": "celery",
+        "ok": true,
+        "downloads_30d": 55479765,
+        "downloads_7d": 10235030,
+        "downloads_1d": 1774832
+      },
+      "npm": null,
+      "combined_pkg_downloads_30d": 55479765,
+      "external_adoption_percentile": 63
+    },
+    {
+      "slug": "gemini-api",
+      "name": "Gemini API",
+      "category": "llm-api",
+      "github": {
+        "repo": "googleapis/python-genai",
+        "ok": true,
+        "stars": 4176,
+        "forks": 1107,
+        "open_issues": 457,
+        "pushed_at": "2026-12-30T20:11:20Z",
+        "license": "Apache-2.0",
+        "archived": false
+      },
+      "pypi": {
+        "package": "google-genai",
+        "ok": true,
+        "downloads_30d": 173625169,
+        "downloads_7d": 36131719,
+        "downloads_1d": 5810271
+      },
+      "npm": {
+        "package": "@google/genai",
+        "ok": true,
+        "downloads_30d": 163066926
+      },
+      "combined_pkg_downloads_30d": 336692095,
+      "external_adoption_percentile": 62
+    },
+    {
+      "slug": "pgvector",
+      "name": "pgvector",
+      "category": "vector-database",
+      "github": {
+        "repo": "pgvector/pgvector",
+        "ok": true,
+        "stars": 24159,
+        "forks": 1455,
+        "open_issues": 16,
+        "pushed_at": "2026-12-30T18:22:59Z",
+        "license": "NOASSERTION",
+        "archived": false
+      },
+      "pypi": {
+        "package": "pgvector",
+        "ok": true,
+        "downloads_30d": 44829020,
+        "downloads_7d": 9006991,
+        "downloads_1d": 1556797
+      },
+      "npm": {
+        "package": "pgvector",
+        "ok": true,
+        "downloads_30d": 4744214
+      },
+      "combined_pkg_downloads_30d": 49573234,
+      "external_adoption_percentile": 60
+    },
+    {
+      "slug": "qdrant",
+      "name": "Qdrant",
+      "category": "vector-database",
+      "github": {
+        "repo": "qdrant/qdrant",
+        "ok": true,
+        "stars": 36242,
+        "forks": 2996,
+        "open_issues": 1011,
+        "pushed_at": "2026-12-30T18:19:17Z",
+        "license": "Apache-2.0",
+        "archived": false
+      },
+      "pypi": {
+        "package": "qdrant-client",
+        "ok": true,
+        "downloads_30d": 18149452,
+        "downloads_7d": 4244976,
+        "downloads_1d": 633157
+      },
+      "npm": {
+        "package": "@qdrant/js-client-rest",
+        "ok": true,
+        "downloads_30d": 4008337
+      },
+      "combined_pkg_downloads_30d": 22157789,
+      "external_adoption_percentile": 58
+    },
+    {
+      "slug": "ray",
+      "name": "Ray",
+      "category": "distributed-compute",
+      "github": {
+        "repo": "ray-project/ray",
+        "ok": true,
+        "stars": 44661,
+        "forks": 8499,
+        "open_issues": 4131,
+        "pushed_at": "2026-12-31T00:01:25Z",
+        "license": "Apache-2.0",
+        "archived": false
+      },
+      "pypi": {
+        "package": "ray",
+        "ok": true,
+        "downloads_30d": 15721174,
+        "downloads_7d": 3115453,
+        "downloads_1d": 451972
+      },
+      "npm": null,
+      "combined_pkg_downloads_30d": 15721174,
+      "external_adoption_percentile": 56
+    },
+    {
+      "slug": "ansible",
+      "name": "Ansible",
+      "category": "automation",
+      "github": {
+        "repo": "ansible/ansible",
+        "ok": true,
+        "stars": 72238,
+        "forks": 24343,
+        "open_issues": 965,
+        "pushed_at": "2026-12-23T16:45:55Z",
+        "license": "GPL-3.0",
+        "archived": false
+      },
+      "pypi": {
+        "package": "ansible",
+        "ok": true,
+        "downloads_30d": 9087984,
+        "downloads_7d": 1836662,
+        "downloads_1d": 324973
+      },
+      "npm": null,
+      "combined_pkg_downloads_30d": 9087984,
+      "external_adoption_percentile": 54
+    },
+    {
+      "slug": "mlflow",
+      "name": "MLflow",
+      "category": "mlops",
+      "github": {
+        "repo": "mlflow/mlflow",
+        "ok": true,
+        "stars": 30912,
+        "forks": 6874,
+        "open_issues": 1310,
+        "pushed_at": "2026-12-30T23:54:31Z",
+        "license": "Apache-2.0",
+        "archived": false
+      },
+      "pypi": {
+        "package": "mlflow",
+        "ok": true,
+        "downloads_30d": 20926168,
+        "downloads_7d": 3822441,
+        "downloads_1d": 608316
+      },
+      "npm": null,
+      "combined_pkg_downloads_30d": 20926168,
+      "external_adoption_percentile": 52
+    },
+    {
+      "slug": "sentence-transformers",
+      "name": "Sentence Transformers",
+      "category": "ml-framework",
+      "github": {
+        "repo": "UKPLab/sentence-transformers",
+        "ok": true,
+        "stars": 19447,
+        "forks": 3213,
+        "open_issues": 1425,
+        "pushed_at": "2026-12-30T14:18:43Z",
+        "license": "Apache-2.0",
+        "archived": false
+      },
+      "pypi": {
+        "package": "sentence-transformers",
+        "ok": true,
+        "downloads_30d": 22294823,
+        "downloads_7d": 4799817,
+        "downloads_1d": 725844
+      },
+      "npm": null,
+      "combined_pkg_downloads_30d": 22294823,
+      "external_adoption_percentile": 50
+    },
+    {
+      "slug": "vllm",
+      "name": "vLLM",
+      "category": "inference-engine",
+      "github": {
+        "repo": "vllm-project/vllm",
+        "ok": true,
+        "stars": 99914,
+        "forks": 27067,
+        "open_issues": 14907,
+        "pushed_at": "2026-12-30T21:00:05Z",
+        "license": "Apache-2.0",
+        "archived": false
+      },
+      "pypi": {
+        "package": "vllm",
+        "ok": true,
+        "downloads_30d": 3009406,
+        "downloads_7d": 750562,
+        "downloads_1d": 117094
+      },
+      "npm": null,
+      "combined_pkg_downloads_30d": 3009406,
+      "external_adoption_percentile": 48
+    },
+    {
+      "slug": "apache-airflow",
+      "name": "Apache Airflow",
+      "category": "orchestration",
+      "github": {
+        "repo": "apache/airflow",
+        "ok": true,
+        "stars": 48128,
+        "forks": 18831,
+        "open_issues": 2593,
+        "pushed_at": "2026-12-31T00:15:45Z",
+        "license": "Apache-2.0",
+        "archived": false
+      },
+      "pypi": {
+        "package": "apache-airflow",
+        "ok": true,
+        "downloads_30d": 5044547,
+        "downloads_7d": 953825,
+        "downloads_1d": 155511
+      },
+      "npm": null,
+      "combined_pkg_downloads_30d": 5044547,
+      "external_adoption_percentile": 46
+    },
+    {
+      "slug": "chroma",
+      "name": "Chroma",
+      "category": "vector-database",
+      "github": {
+        "repo": "chroma-core/chroma",
+        "ok": true,
+        "stars": 29982,
+        "forks": 2718,
+        "open_issues": 1120,
+        "pushed_at": "2026-12-25T21:08:18Z",
+        "license": "Apache-2.0",
+        "archived": false
+      },
+      "pypi": {
+        "package": "chromadb",
+        "ok": true,
+        "downloads_30d": 6776180,
+        "downloads_7d": 1395266,
+        "downloads_1d": 218850
+      },
+      "npm": {
+        "package": "chromadb",
+        "ok": true,
+        "downloads_30d": 1222921
+      },
+      "combined_pkg_downloads_30d": 7999101,
+      "external_adoption_percentile": 44
+    },
+    {
+      "slug": "open-webui",
+      "name": "Open WebUI",
+      "category": "local-llm",
+      "github": {
+        "repo": "open-webui/open-webui",
+        "ok": true,
+        "stars": 162537,
+        "forks": 23537,
+        "open_issues": 320,
+        "pushed_at": "2026-12-30T23:05:43Z",
+        "license": "NOASSERTION",
+        "archived": false
+      },
+      "pypi": {
+        "package": "open-webui",
+        "ok": true,
+        "downloads_30d": 1393276,
+        "downloads_7d": 276376,
+        "downloads_1d": 29396
+      },
+      "npm": null,
+      "combined_pkg_downloads_30d": 1393276,
+      "external_adoption_percentile": 42
+    },
+    {
+      "slug": "milvus",
+      "name": "Milvus",
+      "category": "vector-database",
+      "github": {
+        "repo": "milvus-io/milvus",
+        "ok": true,
+        "stars": 46971,
+        "forks": 4394,
+        "open_issues": 1831,
+        "pushed_at": "2026-12-30T19:21:32Z",
+        "license": "Apache-2.0",
+        "archived": false
+      },
+      "pypi": {
+        "package": "pymilvus",
+        "ok": true,
+        "downloads_30d": 3294811,
+        "downloads_7d": 674276,
+        "downloads_1d": 123301
+      },
+      "npm": {
+        "package": "@zilliz/milvus2-sdk-node",
+        "ok": true,
+        "downloads_30d": 1342812
+      },
+      "combined_pkg_downloads_30d": 4637623,
+      "external_adoption_percentile": 40
+    },
+    {
+      "slug": "kubeflow",
+      "name": "Kubeflow",
+      "category": "mlops",
+      "github": {
+        "repo": "kubeflow/kubeflow",
+        "ok": true,
+        "stars": 16032,
+        "forks": 2720,
+        "open_issues": 1,
+        "pushed_at": "2026-09-30T23:20:11Z",
+        "license": "Apache-2.0",
+        "archived": false
+      },
+      "pypi": {
+        "package": "kfp",
+        "ok": true,
+        "downloads_30d": 12003643,
+        "downloads_7d": 2267327,
+        "downloads_1d": 314247
+      },
+      "npm": null,
+      "combined_pkg_downloads_30d": 12003643,
+      "external_adoption_percentile": 38
+    },
+    {
+      "slug": "crewai",
+      "name": "CrewAI",
+      "category": "agent-framework",
+      "github": {
+        "repo": "crewAIInc/crewAI",
+        "ok": true,
+        "stars": 62419,
+        "forks": 9718,
+        "open_issues": 2012,
+        "pushed_at": "2026-12-30T23:22:06Z",
+        "license": "MIT",
+        "archived": false
+      },
+      "pypi": {
+        "package": "crewai",
+        "ok": true,
+        "downloads_30d": 2553822,
+        "downloads_7d": 606263,
+        "downloads_1d": 84819
+      },
+      "npm": null,
+      "combined_pkg_downloads_30d": 2553822,
+      "external_adoption_percentile": 37
+    },
+    {
+      "slug": "langsmith",
+      "name": "LangSmith",
+      "category": "llm-observability",
+      "github": {
+        "repo": "langchain-ai/langsmith-sdk",
+        "ok": true,
+        "stars": 1088,
+        "forks": 317,
+        "open_issues": 202,
+        "pushed_at": "2026-10-16T17:24:02Z",
+        "license": "MIT",
+        "archived": true
+      },
+      "pypi": {
+        "package": "langsmith",
+        "ok": true,
+        "downloads_30d": 100271982,
+        "downloads_7d": 19761037,
+        "downloads_1d": 3336063
+      },
+      "npm": {
+        "package": "langsmith",
+        "ok": true,
+        "downloads_30d": 45084205
+      },
+      "combined_pkg_downloads_30d": 145356187,
+      "external_adoption_percentile": 35
+    },
+    {
+      "slug": "weaviate",
+      "name": "Weaviate",
+      "category": "vector-database",
+      "github": {
+        "repo": "weaviate/weaviate",
+        "ok": true,
+        "stars": 17023,
+        "forks": 1464,
+        "open_issues": 952,
+        "pushed_at": "2026-12-30T19:47:44Z",
+        "license": "NOASSERTION",
+        "archived": false
+      },
+      "pypi": {
+        "package": "weaviate-client",
+        "ok": true,
+        "downloads_30d": 5505491,
+        "downloads_7d": 1163552,
+        "downloads_1d": 187697
+      },
+      "npm": {
+        "package": "weaviate-client",
+        "ok": true,
+        "downloads_30d": 2022189
+      },
+      "combined_pkg_downloads_30d": 7527680,
+      "external_adoption_percentile": 33
+    },
+    {
+      "slug": "llamaindex",
+      "name": "LlamaIndex",
+      "category": "agent-framework",
+      "github": {
+        "repo": "run-llama/llama_index",
+        "ok": true,
+        "stars": 53416,
+        "forks": 8968,
+        "open_issues": 1968,
+        "pushed_at": "2026-12-30T00:48:31Z",
+        "license": "MIT",
+        "archived": false
+      },
+      "pypi": {
+        "package": "llama-index",
+        "ok": true,
+        "downloads_30d": 1516442,
+        "downloads_7d": 264351,
+        "downloads_1d": 47244
+      },
+      "npm": {
+        "package": "llamaindex",
+        "ok": true,
+        "downloads_30d": 748796
+      },
+      "combined_pkg_downloads_30d": 2265238,
+      "external_adoption_percentile": 31
+    },
+    {
+      "slug": "nvidia-triton",
+      "name": "NVIDIA Triton",
+      "category": "inference-engine",
+      "github": {
+        "repo": "triton-inference-server/server",
+        "ok": true,
+        "stars": 11228,
+        "forks": 1890,
+        "open_issues": 884,
+        "pushed_at": "2026-12-24T16:04:13Z",
+        "license": "BSD-3-Clause",
+        "archived": false
+      },
+      "pypi": {
+        "package": "tritonclient",
+        "ok": true,
+        "downloads_30d": 7560693,
+        "downloads_7d": 1690489,
+        "downloads_1d": 253132
+      },
+      "npm": null,
+      "combined_pkg_downloads_30d": 7560693,
+      "external_adoption_percentile": 29
+    },
+    {
+      "slug": "llamacpp",
+      "name": "llama.cpp",
+      "category": "local-llm",
+      "github": {
+        "repo": "ggml-org/llama.cpp",
+        "ok": true,
+        "stars": 141343,
+        "forks": 28169,
+        "open_issues": 3580,
+        "pushed_at": "2026-12-30T23:39:58Z",
+        "license": "MIT",
+        "archived": false
+      },
+      "pypi": {
+        "package": "llama-cpp-python",
+        "ok": true,
+        "downloads_30d": 589944,
+        "downloads_7d": 122734,
+        "downloads_1d": 17512
+      },
+      "npm": null,
+      "combined_pkg_downloads_30d": 589944,
+      "external_adoption_percentile": 27
+    },
+    {
+      "slug": "sglang",
+      "name": "SGLang",
+      "category": "inference-engine",
+      "github": {
+        "repo": "sgl-project/sglang",
+        "ok": true,
+        "stars": 40338,
+        "forks": 12184,
+        "open_issues": 9987,
+        "pushed_at": "2026-12-31T00:14:59Z",
+        "license": "Apache-2.0",
+        "archived": false
+      },
+      "pypi": {
+        "package": "sglang",
+        "ok": true,
+        "downloads_30d": 851488,
+        "downloads_7d": 109046,
+        "downloads_1d": 24087
+      },
+      "npm": null,
+      "combined_pkg_downloads_30d": 851488,
+      "external_adoption_percentile": 25
+    },
+    {
+      "slug": "autogen",
+      "name": "AutoGen",
+      "category": "agent-framework",
+      "github": {
+        "repo": "microsoft/autogen",
+        "ok": true,
+        "stars": 62031,
+        "forks": 9484,
+        "open_issues": 1168,
+        "pushed_at": "2026-11-12T10:19:36Z",
+        "license": "CC-BY-4.0",
+        "archived": true
+      },
+      "pypi": {
+        "package": "autogen-agentchat",
+        "ok": true,
+        "downloads_30d": 408874,
+        "downloads_7d": 65762,
+        "downloads_1d": 9121
+      },
+      "npm": null,
+      "combined_pkg_downloads_30d": 408874,
+      "external_adoption_percentile": 23
+    },
+    {
+      "slug": "modal",
+      "name": "Modal",
+      "category": "gpu-cloud",
+      "github": {
+        "repo": "modal-labs/modal-client",
+        "ok": true,
+        "stars": 547,
+        "forks": 164,
+        "open_issues": 33,
+        "pushed_at": "2026-12-30T16:25:18Z",
+        "license": "Apache-2.0",
+        "archived": false
+      },
+      "pypi": {
+        "package": "modal",
+        "ok": true,
+        "downloads_30d": 42538206,
+        "downloads_7d": 8395496,
+        "downloads_1d": 1477121
+      },
+      "npm": null,
+      "combined_pkg_downloads_30d": 42538206,
+      "external_adoption_percentile": 21
+    },
+    {
+      "slug": "hardhat",
+      "name": "Hardhat",
+      "category": "web3",
+      "github": {
+        "repo": "NomicFoundation/hardhat",
+        "ok": true,
+        "stars": 8531,
+        "forks": 1775,
+        "open_issues": 558,
+        "pushed_at": "2026-12-30T18:53:35Z",
+        "license": "NOASSERTION",
+        "archived": false
+      },
+      "pypi": null,
+      "npm": {
+        "package": "hardhat",
+        "ok": true,
+        "downloads_30d": 2215012
+      },
+      "combined_pkg_downloads_30d": 2215012,
+      "external_adoption_percentile": 19
+    },
+    {
+      "slug": "haystack",
+      "name": "Haystack",
+      "category": "agent-framework",
+      "github": {
+        "repo": "deepset-ai/haystack",
+        "ok": true,
+        "stars": 27352,
+        "forks": 3682,
+        "open_issues": 245,
+        "pushed_at": "2026-12-30T18:49:18Z",
+        "license": "Apache-2.0",
+        "archived": false
+      },
+      "pypi": {
+        "package": "haystack-ai",
+        "ok": true,
+        "downloads_30d": 629984,
+        "downloads_7d": 123335,
+        "downloads_1d": 19149
+      },
+      "npm": null,
+      "combined_pkg_downloads_30d": 629984,
+      "external_adoption_percentile": 17
+    },
+    {
+      "slug": "groq",
+      "name": "Groq",
+      "category": "llm-api",
+      "github": {
+        "repo": "groq/groq-python",
+        "ok": true,
+        "stars": 623,
+        "forks": 66,
+        "open_issues": 5,
+        "pushed_at": "2026-09-04T20:45:45Z",
+        "license": "Apache-2.0",
+        "archived": false
+      },
+      "pypi": {
+        "package": "groq",
+        "ok": true,
+        "downloads_30d": 15733885,
+        "downloads_7d": 3290290,
+        "downloads_1d": 513372
+      },
+      "npm": {
+        "package": "groq-sdk",
+        "ok": true,
+        "downloads_30d": 5600146
+      },
+      "combined_pkg_downloads_30d": 21334031,
+      "external_adoption_percentile": 15
+    },
+    {
+      "slug": "pinecone",
+      "name": "Pinecone",
+      "category": "vector-database",
+      "github": {
+        "repo": "pinecone-io/pinecone-python-client",
+        "ok": true,
+        "stars": 457,
+        "forks": 148,
+        "open_issues": 63,
+        "pushed_at": "2026-12-29T21:03:10Z",
+        "license": "Apache-2.0",
+        "archived": false
+      },
+      "pypi": {
+        "package": "pinecone",
+        "ok": true,
+        "downloads_30d": 5433608,
+        "downloads_7d": 1138448,
+        "downloads_1d": 199736
+      },
+      "npm": {
+        "package": "@pinecone-database/pinecone",
+        "ok": true,
+        "downloads_30d": 4656564
+      },
+      "combined_pkg_downloads_30d": 10090172,
+      "external_adoption_percentile": 13
+    },
+    {
+      "slug": "kubernetes",
+      "name": "Kubernetes",
+      "category": "infrastructure",
+      "github": {
+        "repo": "kubernetes/kubernetes",
+        "ok": true,
+        "stars": 128055,
+        "forks": 44654,
+        "open_issues": 3413,
+        "pushed_at": "2026-12-30T21:28:30Z",
+        "license": "Apache-2.0",
+        "archived": false
+      },
+      "pypi": null,
+      "npm": null,
+      "combined_pkg_downloads_30d": null,
+      "external_adoption_percentile": 12
+    },
+    {
+      "slug": "deepseek",
+      "name": "DeepSeek",
+      "category": "llm-api",
+      "github": {
+        "repo": "deepseek-ai/DeepSeek-V3",
+        "ok": true,
+        "stars": 105096,
+        "forks": 16740,
+        "open_issues": 394,
+        "pushed_at": "2025-08-28T03:24:37Z",
+        "license": "MIT",
+        "archived": false
+      },
+      "pypi": null,
+      "npm": null,
+      "combined_pkg_downloads_30d": null,
+      "external_adoption_percentile": 10
+    },
+    {
+      "slug": "grafana",
+      "name": "Grafana",
+      "category": "observability",
+      "github": {
+        "repo": "grafana/grafana",
+        "ok": true,
+        "stars": 78650,
+        "forks": 15144,
+        "open_issues": 3135,
+        "pushed_at": "2026-12-30T23:51:48Z",
+        "license": "AGPL-3.0",
+        "archived": false
+      },
+      "pypi": null,
+      "npm": null,
+      "combined_pkg_downloads_30d": null,
+      "external_adoption_percentile": 8
+    },
+    {
+      "slug": "terraform",
+      "name": "Terraform",
+      "category": "iac",
+      "github": {
+        "repo": "hashicorp/terraform",
+        "ok": true,
+        "stars": 50694,
+        "forks": 10608,
+        "open_issues": 1971,
+        "pushed_at": "2026-12-30T00:05:24Z",
+        "license": "NOASSERTION",
+        "archived": false
+      },
+      "pypi": null,
+      "npm": null,
+      "combined_pkg_downloads_30d": null,
+      "external_adoption_percentile": 6
+    },
+    {
+      "slug": "jan-ai",
+      "name": "Jan AI",
+      "category": "local-llm",
+      "github": {
+        "repo": "janhq/jan",
+        "ok": true,
+        "stars": 46969,
+        "forks": 3402,
+        "open_issues": 667,
+        "pushed_at": "2026-12-28T08:36:23Z",
+        "license": "NOASSERTION",
+        "archived": false
+      },
+      "pypi": null,
+      "npm": null,
+      "combined_pkg_downloads_30d": null,
+      "external_adoption_percentile": 4
+    },
+    {
+      "slug": "argocd",
+      "name": "ArgoCD",
+      "category": "gitops",
+      "github": {
+        "repo": "argoproj/argo-cd",
+        "ok": true,
+        "stars": 24940,
+        "forks": 8187,
+        "open_issues": 4611,
+        "pushed_at": "2026-12-30T20:03:26Z",
+        "license": "Apache-2.0",
+        "archived": false
+      },
+      "pypi": null,
+      "npm": null,
+      "combined_pkg_downloads_30d": null,
+      "external_adoption_percentile": 2
+    }
+  ],
+  "sha256": "50de0a3530ac7f33a9efaad16167777f67e9cf5b092b4420b8f2f9b511e4e0e3"
+}
